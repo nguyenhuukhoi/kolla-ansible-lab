@@ -1,0 +1,16 @@
+---
+nova_cell_compute_provider_config:
+  meta:
+    schema_version: "1.0"
+  providers:
+    - identification:
+        name: "$COMPUTE_NODE"
+      inventories:
+        additional:
+          - CUSTOM_DISK_SSD:
+              total: 8
+              reserved: 0
+              min_unit: 1
+              max_unit: 1
+              step_size: 1
+              allocation_ratio: 1.0

@@ -1,0 +1,12 @@
+---
+kolla_ansible_version: "2025.2"
+venv_path: "/opt/kolla-venvs/2025.2"
+
+globals:  
+  kolla_base_distro: "ubuntu"
+  kolla_install_type: "source"
+  network_interface: "eth0"
+  neutron_external_interface: "eth1"
+#  enable_magnum: "yes"
+
+  
